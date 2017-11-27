@@ -2,11 +2,11 @@
 
 ## Marqueur de temp (timepoint)
 Les marqueurs de temps permettent de définir l'évolution temporelle de la température à l'intérieur de la serre. Ils peuvent être définis de 3 manières : 
-- relativement au lever du soleil (60 minutes avant à 60 minutes après)
-- manuellement (entre 00:01 et 23:59)
-- relativement au coucher du soleil (60 minutes avant à 60 minutes après)
-
-Chaque marqueur de temps permet de définir une nouvelle plage de température normale. Les deux extrêmes de cette plage sont la température de réchauffement et la température de refroidissement.
+- relativement au lever du soleil (60 minutes avant à 60 minutes après) 
+- manuellement (entre 00:01 et 23:59) 
+- relativement au coucher du soleil (60 minutes avant à 60 minutes après) 
+ 
+Chaque marqueur de temps permet de définir une nouvelle plage de température normale. Les deux extrêmes de cette plage sont la température de réchauffement et la température de refroidissement. 
 
 ### Température de réchauffement/refroidissement (heatingTemperature, coolingTemperature)
 La température de réchauffement est la température de référence pour les éléments de chauffage (fournaises). 
@@ -30,7 +30,6 @@ Concrètement, au niveau du code, un programme temporel se déclare de la façon
   timepoint5.setParameters(SS, 0, 17,  19);  
 (À partir du coucher du soleil, la normale de température devra se situer entre 17 et 19C.) 
 
-
   
 
 
@@ -44,7 +43,8 @@ Les paramètres de base d'un système de côté ouvrant sont les suivants :
 Hysteresis : (voir fonctionnement en paliers)  
 Temps d'ouverture : temps d'ouverture total en secondes (0-255 secondes) 
 Temps de fermeture : temps de fermeture total en secondes (0-255 secondes) 
-Incréments : unité de mesure de l'ouverture (100 recommandé pour ouverture en pourcentage)  
+Incréments : unité de mesure de l'ouverture (100 recommandé pour ouverture en pourcentage) 
+
 Temps de pause : temps de pause entre chaque phase d'ouverture/fermeture (0-255 secondes) 
 Sécurité : pour actionner dispositif de sécurité externe. La variable "sécurité" est un marqueur et n'implique pas d'action en soi (vrai ou faux) 
 
