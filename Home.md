@@ -19,20 +19,18 @@ Lors d'une transition entre deux périodes, les températures de réchauffement 
 ### Programmation
 Concrètement, au niveau du code, un programme temporel se déclare de la façon suivante : 
   
-   **timepoint1.setParameters(SR, -30, 18, 20);**  
+**timepoint1.setParameters(SR, -30, 18, 20);**  
 (À partir de 30 minutes avant le lever du soleil, la normale de température devra se situer entre 18 et 20C.)  
-   **timepoint2. setParameters(SR, 0, 18, 22);**   
+**timepoint2. setParameters(SR, 0, 18, 22);**   
 (À partir du lever du soleil, la normale de température devra se situer entre 18 et 22C.)  
-   **timepoint3.setParameters(CLOCK, 12, 30, 20, 24);**   
+**timepoint3.setParameters(CLOCK, 12, 30, 20, 24);**   
 (À partir de 12h30, la normale de température devra se situer entre 20 et 24C.)    
-   **timepoint4.setParameters(SS, -60, 16, 18);**    
+**timepoint4.setParameters(SS, -60, 16, 18);**    
 (À partir d'1h avant le coucher du soleil, la normale de température devra se situer entre 16 et 18C.)   
-   **timepoint5.setParameters(SS, 0, 17,  19);**   
+**timepoint5.setParameters(SS, 0, 17,  19);**   
 (À partir du coucher du soleil, la normale de température devra se situer entre 17 et 19C.)   
 
   
-
-
 
 ## Paramètres de côtés ouvrants
 Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui intéragissent en parallèle avec leur propre système d'ouverture. 
