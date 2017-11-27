@@ -1,6 +1,6 @@
-#Concepts
+# Concepts
 
-##Marqueur de temp (timepoint)
+## Marqueur de temp (timepoint)
 Les marqueurs de temps permettent de définir l'évolution temporelle de la température à l'intérieur de la serre. Ils peuvent être définis de 3 manières : 
 - relativement au lever du soleil (60 minutes avant à 60 minutes après)
 - manuellement (entre 00:01 et 23:59)
@@ -8,15 +8,15 @@ Les marqueurs de temps permettent de définir l'évolution temporelle de la temp
 
 Chaque marqueur de temps permet de définir une nouvelle plage de température normale. Les deux extrêmes de cette plage sont la température de réchauffement et la température de refroidissement.
 
-###Température de réchauffement/refroidissement (heatingTemperature, coolingTemperature)
+### Température de réchauffement/refroidissement (heatingTemperature, coolingTemperature)
 La température de réchauffement est la température de référence pour les éléments de chauffage (fournaises).
 La température de refroidissement est la température de référence pour les éléments de refroidissement (rollups, ventilation).
 L'écart entre ces deux variables est la température "normale" dans laquelle la serre peut se situer sans penser actionner quoi que ce soit. Elle est généralement plus large le jour que la nuit.
 
-###Rampe (ramping)
+### Rampe (ramping)
 Lors d'une transition entre deux périodes, les températures de réchauffement et de refroidissement évoluent progressivement, pour éviter de provoquer un choc sur les plants. Le temps de rampe, c'est le nombre de minutes avant que les températures de références augmentent ou diminuent de +0,5C. Par exemple, si la température de refroidissement passe de 22 à 24C, et que le temps de rampe est de 10 minutes, il faudra attendre 40 minutes avant que la rempérature de refroidissement monte effectivement à 24C.
 
-###Programmation
+### Programmation
 Concrètement, au niveau du code, un programme temporel se déclare de la façon suivante : 
   
   timepoint1.setParameters(SR, -30, 18, 20);
@@ -35,14 +35,14 @@ Concrètement, au niveau du code, un programme temporel se déclare de la façon
 
 
 
-##Paramètres de côtés ouvrants
+## Paramètres de côtés ouvrants
 Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui intéragissent en parallèle avec leur propre système d'ouverture. 
 La pertinence de contrôler ses deux côtés indépendamment peut survenir lorsqu'un des deux côtés est exposé aux vents dominants, pour avoir une ouverture toujours plus grande du côté non-directement exposé. Un système d'ouverture peut actionner autant de moteurs que nécessaire (avec le boitier relais approprié évidemment).
 
 Les paramètres de base d'un système de côté ouvrant sont les suivants : 
 
 
-##Fonctionnement en paliers (rollups)
+## Fonctionnement en paliers (rollups)
 
-#Paramètres de ventilation
-#Paramètres de fournaise
+## Paramètres de ventilation
+## Paramètres de fournaise
