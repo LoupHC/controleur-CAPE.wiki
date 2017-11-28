@@ -29,11 +29,7 @@ Concrètement, au niveau du code, un programme temporel se déclare de la façon
 (À partir d'1h avant le coucher du soleil, la normale de température devra se situer entre 16 et 18C.)   
 **timepoint5.setParameters(SS, 0, 17,  19);**   
 (À partir du coucher du soleil, la normale de température devra se situer entre 17 et 19C.)   
-
-[ex. de programme](file:///home/loup/Bureau/Pr%C3%A9sentation%20arduino/programme%20temporel.png)
-[rampe 5 minutes](file:///home/loup/Bureau/Pr%C3%A9sentation%20arduino/rampins%205.png)
-[rampe 10 minutes](file:///home/loup/Bureau/Pr%C3%A9sentation%20arduino/ramping%2010.png)
-
+![Programme temporel](file:///home/loup/Bureau/Pr%C3%A9sentation%20arduino/programme%20temporel.png)
 ## Paramètres de côtés ouvrants
 Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui intéragissent en parallèle avec leur propre système d'ouverture. 
 La pertinence de contrôler ses deux côtés indépendamment peut survenir lorsqu'un des deux côtés est exposé aux vents dominants, pour avoir une ouverture toujours plus grande du côté non-directement exposé. Un système d'ouverture peut actionner autant de moteurs que nécessaire (avec le boitier relais approprié évidemment). 
