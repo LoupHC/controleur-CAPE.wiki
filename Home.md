@@ -45,7 +45,6 @@ Les paramètres de base d'un système de côté ouvrant sont les suivants :
 - Temps de fermeture : temps de fermeture total en secondes (0-255 secondes)  
 - Incréments : unité de mesure de l'ouverture (100 recommandé pour ouverture en pourcentage) 
 - Temps de pause : temps de pause entre chaque phase d'ouverture/fermeture (0-255 secondes)  
-- Sécurité : pour actionner dispositif de sécurité externe. La variable "sécurité" est un marqueur et n'implique pas d'action en soi (vrai ou faux) 
 
 ## Fonctionnement en paliers (rollups)
 
