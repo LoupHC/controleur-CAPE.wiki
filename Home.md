@@ -30,9 +30,9 @@ Concrètement, au niveau du code, un programme temporel se déclare de la façon
 **timepoint5.setParameters(SS, 0, 17,  19);**   
 (À partir du coucher du soleil, la normale de température devra se situer entre 17 et 19C.)  
   
-[Programme temporel](https://github.com/Images/programme_temporel.png)
-[Rampe 5 minutes](https://github.com/Images/programme_temporel.png)
-[Rampe 10 minutes](https://github.com/Images/programme_temporel.png)
+[Programme temporel](https://github.com/LoupHC/controleur-CAPE/Images/programme_temporel.png)  
+[Rampe 5 minutes](https://github.com/LoupHC/controleur-CAPE/Images/programme_temporel.png)  
+[Rampe 10 minutes](https://github.com/LoupHC/controleur-CAPE/Images/programme_temporel.png)  
 
 ## Paramètres de côtés ouvrants
 Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui intéragissent en parallèle avec leur propre système d'ouverture. 
