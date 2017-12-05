@@ -5,6 +5,6 @@
 
 [[Côtés ouvrants (testée)]]
 
-[[Côtés ouvrants (expérimentale]]
+[[Côtés ouvrants (expérimentale)]]
 
 [[Ventilation/fournaise]]
