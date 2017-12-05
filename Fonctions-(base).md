@@ -1,7 +1,7 @@
 # Concepts
 ## Paramètres de côtés ouvrants
-Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui intéragissent en parallèle avec leur propre système d'ouverture. 
-La pertinence de contrôler ses deux côtés indépendamment peut survenir lorsqu'un des deux côtés est exposé aux vents dominants, pour avoir une ouverture toujours plus grande du côté non-directement exposé. Un système d'ouverture peut actionner autant de moteurs que nécessaire (avec le boitier relais approprié). 
+Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui agissent indépendamment selon leur propre système d'ouverture. 
+La pertinence de contrôler ses deux côtés indépendamment peut survenir lorsqu'un des deux côtés est exposé aux vents dominants, pour avoir une ouverture toujours plus grande du côté non-exposé. Une fois défini, un système d'ouverture peut actionner autant de moteurs que nécessaire (avec le boitier relais approprié). 
 
 Les paramètres de base d'un système de côté ouvrant sont les suivants :  
 
@@ -35,40 +35,3 @@ Les paramètres suivants vont s'appliquer :
 - 30 secondes de pause entre chaque séquence d'ouverture  
 
 Le dernier paramètre est toujours défini comme "true".
-
-## Paramètres de ventilation
-
-La ventilation compte deux paramètres, un modificateur et un hysteresis.
-Le calcul pour définir la température d'activation d'une unité de ventilation est le suivant : 
-
-**température d'activation  = température de refroidissement + modificateur**
-
-Pour l'arrêt de l'unité de ventilation, le même calcul d'hysteresis s'applique que pour les rollups
-
-**température d'arrêt = température d'activation - hysteresis**
-
-### Programmation
-Si on indique :  
-**fan1.setParameters(3, 1);**
-
-Les paramètres suivants vont s'appliquer  
-Modificateur : +3C (s'applique à la température de refroidissement)  
-Hysteresis : 1C
-
-## Paramètres de fournaise
-
-Le calcul pour les fournaises utilise les même paramètres (modificateur et un hysteresis). Ici, on utilise la température de réchauffement comme point de référence.  
-
-**température d'activation  = température de réchauffement + modificateur**
-
-Pour l'arrêt des unités de chauffage, vient s'ajouter, plutôt que se soustraire, à la température d'activation.  
-
-**température d'arrêt = température d'activation + hysteresis**
-
-### Programmation
-Si on indique :  
-**heater1.setParameters(-2, 2);**
-
-Les paramètres suivants vont s'appliquer  :  
-Modificateur : -2C (s'applique à la température de réchauffement)
-Hysteresis : 2C
