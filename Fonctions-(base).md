@@ -44,7 +44,7 @@ Les paramètres de base d'un système de côté ouvrant sont les suivants :
 - Hysteresis : écart de température avant de refermer le côté ouvrant  
 - Temps d'ouverture : temps d'ouverture total en secondes (0-255 secondes)  
 - Temps de fermeture : temps de fermeture total en secondes (0-255 secondes)  
-- Incréments : unité de mesure de l'ouverture (100 recommandé pour ouverture en pourcentage)  
+- Incréments : unité de mesure de l'ouverture, correspond au nombre de paliers de l'ouverture  
 - Temps de pause : temps de pause entre chaque phase d'ouverture/fermeture (0-255 secondes)  
 
 Le calcul pour l'ouverture s'effectue comme suit : 
@@ -55,19 +55,20 @@ Le calcul pour la fermeture s'effectue comme suit :
   
 **température de fermeture du rollup = température d'ouverture - hysteresis**
 
-
+Lors d'un cycle d'ouverture ou de fermeture, un signal est envoyé le temps que les rollups montent d'un incrément. Ce temps de rotation est défini en fonction du temps de rotation total divisé par le nombre d'incréments. S'ensuit une période de pause durant laquelle le(s) moteur(s) associé(s) est/sont immobilisé(s), peut importe les fluctuations de température.
 
 ### Programmation
 Si on indique :  
 **rollup1.setParameters(0, 1, 189, 150, 5, 30, true);**
 
 Les paramètres suivants vont s'appliquer :  
-Modificateur : +0C  
-Hysteresis : 1C  
-189 secondes pour l'ouverture complète  
-150 secondes pour la fermeture complète  
-5 paliers d'ouverture  
-30 secondes de pause entre chaque séquence d'ouverture  
+- Modificateur : +0C  
+- Hysteresis : 1C  
+- 189 secondes pour l'ouverture complète  
+- 150 secondes pour la fermeture complète  
+- 5 paliers d'ouverture  
+- 30 secondes de pause entre chaque séquence d'ouverture  
+
 Le dernier paramètre est toujours défini comme "true".
 
 ## Paramètres de ventilation
