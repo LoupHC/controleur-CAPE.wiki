@@ -1,6 +1,6 @@
 
 ## Marqueur de temp (timepoint)
-Les marqueurs de temps permettent de définir l'évolution temporelle de la température à l'intérieur de la serre. Ils peuvent être définis de 3 manières : 
+Les marqueurs de temps permettent de définir l'évolution souhaitée de la température à l'intérieur de la serre, à travers le temps. Ils peuvent être définis de 3 manières : 
 - relativement au lever du soleil (60 minutes avant à 60 minutes après) 
 - manuellement (entre 00:01 et 23:59) 
 - relativement au coucher du soleil (60 minutes avant à 60 minutes après) 
