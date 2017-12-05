@@ -17,7 +17,7 @@ L'écart entre ces deux variables est la température "normale" dans laquelle la
 Lors d'une transition entre deux périodes, les températures de réchauffement et de refroidissement évoluent progressivement, pour éviter de provoquer un choc sur les plants. Le temps de rampe, c'est le nombre de minutes avant que les températures de références augmentent ou diminuent de +0,5C. Par exemple, si la température de refroidissement passe de 22 à 24C, et que le temps de rampe est de 10 minutes, il faudra attendre 40 minutes avant que la rempérature de refroidissement monte effectivement à 24C. 
 
 ### Programmation
-Voici un exemple de programme temporel (**avec la manière de l'écrire dans le code**) : 
+Voici un exemple de programme temporel (**avec la syntaxe utilisée dans le code**) : 
   
 **timepoint1.setParameters(SR, -30, 18, 20);**  
 (À partir de 30 minutes avant le lever du soleil, la normale de température devra se situer entre 18 et 20C.)  
@@ -36,16 +36,16 @@ Voici un exemple de programme temporel (**avec la manière de l'écrire dans le 
 
 ## Paramètres de côtés ouvrants
 Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui intéragissent en parallèle avec leur propre système d'ouverture. 
-La pertinence de contrôler ses deux côtés indépendamment peut survenir lorsqu'un des deux côtés est exposé aux vents dominants, pour avoir une ouverture toujours plus grande du côté non-directement exposé. Un système d'ouverture peut actionner autant de moteurs que nécessaire (avec le boitier relais approprié évidemment). 
+La pertinence de contrôler ses deux côtés indépendamment peut survenir lorsqu'un des deux côtés est exposé aux vents dominants, pour avoir une ouverture toujours plus grande du côté non-directement exposé. Un système d'ouverture peut actionner autant de moteurs que nécessaire (avec le boitier relais approprié). 
 
 Les paramètres de base d'un système de côté ouvrant sont les suivants :  
 
-- Modificateur : écart avec la température de refroidissement conduisant à l'ouverture
-- Hysteresis : écart de température avant de refermer le côté ouvrant
+- Modificateur : écart avec la température de refroidissement conduisant à l'ouverture  
+- Hysteresis : écart de température avant de refermer le côté ouvrant  
 - Temps d'ouverture : temps d'ouverture total en secondes (0-255 secondes)  
 - Temps de fermeture : temps de fermeture total en secondes (0-255 secondes)  
-- Incréments : unité de mesure de l'ouverture (100 recommandé pour ouverture en pourcentage) 
-- Temps de pause : temps de pause entre chaque phase d'ouverture/fermeture (0-255 secondes)    
+- Incréments : unité de mesure de l'ouverture (100 recommandé pour ouverture en pourcentage)  
+- Temps de pause : temps de pause entre chaque phase d'ouverture/fermeture (0-255 secondes)  
 
 Le calcul pour l'ouverture s'effectue comme suit : 
 
