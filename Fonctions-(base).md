@@ -40,27 +40,35 @@ La pertinence de contrôler ses deux côtés indépendamment peut survenir lorsq
 
 Les paramètres de base d'un système de côté ouvrant sont les suivants : 
 
-- Hysteresis : (voir fonctionnement en paliers)  
+- Modificateur : écart avec la température de refroidissement conduisant à l'ouverture
+- Hysteresis : écart de température avant de refermer le côté ouvrant
 - Temps d'ouverture : temps d'ouverture total en secondes (0-255 secondes)  
 - Temps de fermeture : temps de fermeture total en secondes (0-255 secondes)  
 - Incréments : unité de mesure de l'ouverture (100 recommandé pour ouverture en pourcentage) 
-- Temps de pause : temps de pause entre chaque phase d'ouverture/fermeture (0-255 secondes)  
+- Temps de pause : temps de pause entre chaque phase d'ouverture/fermeture (0-255 secondes)    
+
+Le calcul pour l'ouverture s'effectue comme suit : 
+
+**température d'ouverture du rollup = température de refroidissement + modificateur **
+
+Le calcul pour la fermeture s'effectue comme suit :  
+  
+**température de fermeture du rollup = température d'ouverture - hysteresis **
+
+
 
 ### Programmation
 Si on indique : 
 **rollup1.setParameters(0, 1, 189, 150, 100, 30, true);**
 
 Les paramètres suivants vont s'appliquer
+Modificateur : +0C
 Hysteresis : 1C
 189 secondes pour l'ouverture complète
 150 secondes pour la fermeture complète
 Incréments en pourcentage (%)
 30 secondes de pause entre chaque séquence d'ouverture
-Les premier et dernier paramètres sont toujours définis comme "0" et "true".
-
-## Fonctionnement standard (rollups)
-
-### Programmation
+Le dernier paramètre est toujours défini comme "true".
 
 ## Paramètres de ventilation
 
@@ -74,20 +82,20 @@ Pour l'arrêt de l'unité de ventilation, le même calcul d'hysteresis s'appliqu
 **température d'arrêt = température d'activation - hysteresis**
 
 ### Programmation
-Si on indique : 
+Si on indique :  
 **fan1.setParameters(3, 1);**
 
-Les paramètres suivants vont s'appliquer
-Modificateur : +3C (s'applique à la température de refroidissement)
+Les paramètres suivants vont s'appliquer  
+Modificateur : +3C (s'applique à la température de refroidissement)  
 Hysteresis : 1C
 
 ## Paramètres de fournaise
 
-Le calcul pour les fournaises utilise les même paramètres (modificateur et un hysteresis). Ici, on utilise la température de réchauffement comme point de référence.
+Le calcul pour les fournaises utilise les même paramètres (modificateur et un hysteresis). Ici, on utilise la température de réchauffement comme point de référence.  
 
 **température d'activation  = température de réchauffement + modificateur**
 
-Pour l'arrêt des unités de chauffage, vient s'ajouter, plutôt que se soustraire, à la température d'activation.
+Pour l'arrêt des unités de chauffage, vient s'ajouter, plutôt que se soustraire, à la température d'activation.  
 
 **température d'arrêt = température d'activation + hysteresis**
 
@@ -95,8 +103,6 @@ Pour l'arrêt des unités de chauffage, vient s'ajouter, plutôt que se soustrai
 Si on indique :  
 **fan1.setParameters(-2, 2);**
 
-Les paramètres suivants vont s'appliquer
+Les paramètres suivants vont s'appliquer  : 
 Modificateur : -2C (s'applique à la température de réchauffement)
 Hysteresis : 2C
-
-[Programme complet](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Programme%20complet.png)
