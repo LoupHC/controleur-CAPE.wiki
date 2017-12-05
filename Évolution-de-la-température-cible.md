@@ -13,7 +13,7 @@ La température de refroidissement est la température de référence pour les �
 L'écart entre ces deux variables est la température "normale" dans laquelle la serre peut se situer sans penser actionner quoi que ce soit. Elle est généralement plus large le jour que la nuit. 
 
 ### Rampe (ramping)
-Lors d'une transition entre deux périodes, les températures de réchauffement et de refroidissement évoluent progressivement, pour éviter de provoquer un choc sur les plants. Le temps de rampe, c'est le nombre de minutes avant que les températures de références augmentent ou diminuent de +0,5C. Par exemple, si la température de refroidissement passe de 22 à 24C, et que le temps de rampe est de 10 minutes, il faudra attendre 40 minutes avant que la rempérature de refroidissement monte effectivement à 24C. 
+Lors d'une transition entre deux périodes, la fonction **ramping** permet de faire évoluer progressivement les températures de réchauffement et de refroidissement, afin d'éviter de provoquer un choc sur les plants. Le temps de rampe, c'est le nombre de minutes avant que les températures de références augmentent ou diminuent de +0,5C. Par exemple, si la température de refroidissement passe de 22 à 24C entre deux périodes, et que le temps de rampe est de 5 minutes, il faudra attendre 20 minutes avant que la rempérature de refroidissement monte effectivement à 24C. 
 
 ### Programmation
 Voici un exemple de programme temporel (**avec la syntaxe utilisée dans le code**) : 
