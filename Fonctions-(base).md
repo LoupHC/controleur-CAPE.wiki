@@ -38,7 +38,7 @@ Voici un exemple de programme temporel (**avec la manière de l'écrire dans le 
 Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui intéragissent en parallèle avec leur propre système d'ouverture. 
 La pertinence de contrôler ses deux côtés indépendamment peut survenir lorsqu'un des deux côtés est exposé aux vents dominants, pour avoir une ouverture toujours plus grande du côté non-directement exposé. Un système d'ouverture peut actionner autant de moteurs que nécessaire (avec le boitier relais approprié évidemment). 
 
-Les paramètres de base d'un système de côté ouvrant sont les suivants : 
+Les paramètres de base d'un système de côté ouvrant sont les suivants :  
 
 - Modificateur : écart avec la température de refroidissement conduisant à l'ouverture
 - Hysteresis : écart de température avant de refermer le côté ouvrant
@@ -49,16 +49,16 @@ Les paramètres de base d'un système de côté ouvrant sont les suivants :
 
 Le calcul pour l'ouverture s'effectue comme suit : 
 
-**température d'ouverture du rollup = température de refroidissement + modificateur **
+**température d'ouverture du rollup = température de refroidissement + modificateur**
 
 Le calcul pour la fermeture s'effectue comme suit :  
   
-**température de fermeture du rollup = température d'ouverture - hysteresis **
+**température de fermeture du rollup = température d'ouverture - hysteresis**
 
 
 
 ### Programmation
-Si on indique : 
+Si on indique :  
 **rollup1.setParameters(0, 1, 189, 150, 100, 30, true);**
 
 Les paramètres suivants vont s'appliquer
@@ -101,8 +101,8 @@ Pour l'arrêt des unités de chauffage, vient s'ajouter, plutôt que se soustrai
 
 ### Programmation
 Si on indique :  
-**fan1.setParameters(-2, 2);**
+**heater1.setParameters(-2, 2);**
 
-Les paramètres suivants vont s'appliquer  : 
+Les paramètres suivants vont s'appliquer  :  
 Modificateur : -2C (s'applique à la température de réchauffement)
 Hysteresis : 2C
