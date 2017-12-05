@@ -59,15 +59,15 @@ Le calcul pour la fermeture s'effectue comme suit :
 
 ### Programmation
 Si on indique :  
-**rollup1.setParameters(0, 1, 189, 150, 100, 30, true);**
+**rollup1.setParameters(0, 1, 189, 150, 5, 30, true);**
 
-Les paramètres suivants vont s'appliquer
-Modificateur : +0C
-Hysteresis : 1C
-189 secondes pour l'ouverture complète
-150 secondes pour la fermeture complète
-Incréments en pourcentage (%)
-30 secondes de pause entre chaque séquence d'ouverture
+Les paramètres suivants vont s'appliquer :  
+Modificateur : +0C  
+Hysteresis : 1C  
+189 secondes pour l'ouverture complète  
+150 secondes pour la fermeture complète  
+5 paliers d'ouverture  
+30 secondes de pause entre chaque séquence d'ouverture  
 Le dernier paramètre est toujours défini comme "true".
 
 ## Paramètres de ventilation
