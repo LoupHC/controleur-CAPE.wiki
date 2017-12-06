@@ -4,7 +4,7 @@ Le code, les schémas, les plans nécessaires à la conception de ce contrôleur
 
 Ce wiki a pour but de détailler les différentes fonctions de contrôle développées actuellement.
 
-##Aperçu des fonctionnalités##
+## Aperçu des fonctionnalités
 
 Le **Contrôleur-avec-pas-de-nom** dispose de fonctionalités permettant : 
 - de définir jusqu'à 5 périodes de temps permettant de faire évoluer la température normale au courant de la journée
