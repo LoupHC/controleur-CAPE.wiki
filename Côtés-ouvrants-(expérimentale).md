@@ -15,13 +15,14 @@ Les paramètres de base d'un système de côté ouvrant sont les suivants :
 Si on indique : 
 **rollup1.setParameters(0, 1, 189, 150, 100, 30, true);**
 
-Les paramètres suivants vont s'appliquer
-Hysteresis : 1C
-189 secondes pour l'ouverture complète
-150 secondes pour la fermeture complète
-Incréments en pourcentage (%)
-30 secondes de pause entre chaque séquence d'ouverture
-Les premier et dernier paramètres sont toujours définis comme "0" et "true".
+Les paramètres suivants vont s'appliquer:  
+- Hysteresis : 1C  
+- 189 secondes pour l'ouverture complète  
+- 150 secondes pour la fermeture complète  
+- Incréments en pourcentage (%)  
+- 30 secondes de pause entre chaque séquence d'ouverture  
+
+Les premier et dernier paramètres sont toujours définis comme "0" et "true".  
 
 ## Fonctionnement en paliers (rollups)
 
