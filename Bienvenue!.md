@@ -3,3 +3,12 @@ Bienvenue sur le guide de l'utilisateur du **Contrôleur-avec-pas-de-nom**, un o
 Le code, les schémas, les plans nécessaires à la conception de ce contrôleur sont du domaine public.
 
 Ce wiki a pour but de détailler les différentes fonctions de contrôle développées actuellement.
+
+##Aperçu des fonctionnalités##
+
+Le **Contrôleur-avec-pas-de-nom** dispose de fonctionalités permettant : 
+- de définir jusqu'à 5 périodes de temps permettant de faire évoluer la température normale au courant de la journée
+- d'ajuster 
+- de contrôler l'ouverture et la fermeture de moteurs de côtés ouvrants, avec possibilité d'utiliser un programme distinct pour chaque côté de la serre (deux modes de contrôle sont disponibles, un présentement à l'essai, l'autre disponible de manière expérimentale)
+- d'actionner un ou deux systèmes de ventilation
+- d'actionner une ou deux fournaises
