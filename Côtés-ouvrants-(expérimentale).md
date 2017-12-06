@@ -37,17 +37,17 @@ La fermeture s'effectue lorsque la température redescend en dessous de la temp�
 
 Avec un hysteresis de 1C et 100 incréments :
 
-**rollup1.initStage(1,0,10);**
-Lorsque la température dépasse la température de refroidissement, le rollup ouvre à 10%.
-(Lorsque la température tombe un degré plus bas que la température de refroidissement, le rollup ferme) 
-**rollup1.initStage(2,1,30);**
-Lorsque la température dépasse la température de refroidissement de 1C, le rollup ouvre à 30%.
-(Lorsque la température tombe en bas de la température de refroidissement, le rollup ferme à 10%) 
-**rollup1.initStage(3,2,50);**
-Lorsque la température dépasse la température de refroidissement de 2C, le rollup ouvre à 50%.
-(Lorsque la température tombe plus bas la température de refroidissement +1C, le rollup ferme à 30%) 
-**rollup1.initStage(4,3,100);**
-Lorsque la température dépasse la température de refroidissement de 3C, le rollup ouvre à 50%.
-(Lorsque la température tombe plus bas la température de refroidissement +2C, le rollup ferme à 50%) 
+**rollup1.initStage(1,0,10);**  
+Lorsque la température dépasse la température de refroidissement, le rollup ouvre à 10%.  
+(Lorsque la température tombe un degré plus bas que la température de refroidissement, le rollup ferme)  
+**rollup1.initStage(2,1,30);**  
+Lorsque la température dépasse la température de refroidissement de 1C, le rollup ouvre à 30%.  
+(Lorsque la température tombe en bas de la température de refroidissement, le rollup ferme à 10%)  
+**rollup1.initStage(3,2,50);**  
+Lorsque la température dépasse la température de refroidissement de 2C, le rollup ouvre à 50%.  
+(Lorsque la température tombe plus bas la température de refroidissement +1C, le rollup ferme à 30%)   
+**rollup1.initStage(4,3,100);**  
+Lorsque la température dépasse la température de refroidissement de 3C, le rollup ouvre à 50%.  
+(Lorsque la température tombe plus bas la température de refroidissement +2C, le rollup ferme à 50%)   
 
 [Programme en paliers](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Paliers.png)
