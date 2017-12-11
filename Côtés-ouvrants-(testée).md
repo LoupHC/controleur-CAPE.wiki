@@ -29,7 +29,7 @@ Si on indique :
 #define R1_HYST         1  
 #define R1_ROTUP        189  
 #define R1_ROTDOWN      150  
-#define R1_INC          5
+#define R1_INC          5  
 #define R1_PAUSE        30  
 
 
