@@ -1,3 +1,5 @@
+[CONCEPTUEL - SUJET À CHANGEMENTS]
+
 Le contrôleur compte 9 écrans d'affichage différents. Pour naviguer à travers les écrans, on maintient enfoncé le bouton "Affichage" et on appuie sur la touche du clavier numérique correspondant aux paramètres à afficher.  
 
 ## Accueil (1)  
@@ -15,16 +17,18 @@ Sur la troisième ligne, on lit le pourcentage d'ouverture des rollups (est et o
 Sur la quatrième ligne, on lit l'état des fans et des fournaises :  
 **F1 :OFF........|H1:OFF**
 
-## (2)
+## Paramètres rollup(2)
 
-## (3)
+## Paliers:rollup1 (3)
 
-## (4)
+## Paliers:rollup2(4)
 
-## (5)
+## Paramètres fan(5)
 
-## (6)
+## Paramètres fournaise(6)
 
-## (7)
+## Heure timepoint(7)
 
-## (8)
+## Températures timepoint (8)
+
+## Géo(9)
