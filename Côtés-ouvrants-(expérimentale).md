@@ -13,10 +13,10 @@ Les paramètres de base d'un système de côté ouvrant sont les suivants :
 
 ### Programmation
 Si on indique :  
-#define R1_HYST         1  
+**#define R1_HYST         1  
 #define R1_ROTUP        189  
 #define R1_ROTDOWN      150  
-#define R1_PAUSE        30  
+#define R1_PAUSE        30**  
 
 Les paramètres suivants vont s'appliquer:  
 - Hysteresis : 1C  
@@ -36,14 +36,14 @@ La fermeture s'effectue lorsque la température redescend en dessous de la temp�
 
 ### Programmation
 Si on indique :  
-#define R1_S1_MOD       0  
+**#define R1_S1_MOD       0  
 #define R1_S1_TARGET    25  
 #define R1_S2_MOD       1  
 #define R1_S2_TARGET    50  
 #define R1_S3_MOD       2  
 #define R1_S3_TARGET    75  
 #define R1_S4_MOD       3  
-#define R1_S4_TARGET    100  
+#define R1_S4_TARGET    100**  
 
 Avec un hysteresis de 1C :
 
