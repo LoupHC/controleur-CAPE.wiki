@@ -24,7 +24,14 @@ Lors d'un cycle d'ouverture ou de fermeture, un signal est envoyé le temps que 
 
 ### Programmation
 Si on indique :  
-**rollup1.setParameters(0, 1, 189, 150, 5, 30, true);**
+
+#define R1_MOD          0  
+#define R1_HYST         1  
+#define R1_ROTUP        189  
+#define R1_ROTDOWN      150  
+#define R1_INC          5
+#define R1_PAUSE        30  
+
 
 Les paramètres suivants vont s'appliquer :  
 - Modificateur : +0C  
@@ -33,5 +40,3 @@ Les paramètres suivants vont s'appliquer :
 - 150 secondes pour la fermeture complète  
 - 5 paliers d'ouverture  
 - 30 secondes de pause entre chaque séquence d'ouverture  
-
-Le dernier paramètre est toujours défini comme "true".
