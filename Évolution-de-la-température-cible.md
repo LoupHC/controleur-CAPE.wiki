@@ -10,7 +10,7 @@ Chaque marqueur de temps permet de définir une nouvelle plage de température n
 ## Température de réchauffement/refroidissement (heatingTemperature, coolingTemperature)
 La température de réchauffement est la température de référence pour les éléments de chauffage (fournaises). 
 La température de refroidissement est la température de référence pour les éléments de refroidissement (rollups, ventilation). 
-L'écart entre ces deux variables est la température "normale" dans laquelle la serre peut se situer sans penser actionner quoi que ce soit. Elle est généralement plus large le jour que la nuit. 
+L'écart entre ces deux variables est la température "normale" dans laquelle la serre peut se situer sans actionner quoi que ce soit. Elle est généralement plus large le jour que la nuit. 
 
 ## Programmation
 Voici un exemple de programme temporel (**avec la syntaxe utilisée dans le code**) : 
