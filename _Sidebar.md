@@ -5,7 +5,7 @@
 [[Côtés ouvrants (testée)]]  
 [[Côtés ouvrants (expérimentale)]]
 [[Ventilation/fournaise]]  
-
+# Affichage
 # Programmation
 [[Programmation (ordinateur)]]
 [[Programmation (interface)]]
