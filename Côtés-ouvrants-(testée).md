@@ -1,4 +1,3 @@
-# Concepts
 ## Paramètres de côtés ouvrants
 Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui agissent indépendamment selon leur propre système d'ouverture. 
 La pertinence de contrôler ses deux côtés indépendamment peut survenir lorsqu'un des deux côtés est exposé aux vents dominants, pour avoir une ouverture toujours plus grande du côté non-exposé. Une fois défini, un système d'ouverture peut actionner autant de moteurs que nécessaire (avec le boitier relais approprié). 
