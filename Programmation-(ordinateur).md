@@ -8,5 +8,5 @@ La liste de toutes les variables de contrôle se trouvent ici, regroupées par c
 Si vous êtes incertain de quelle variable modifier ou de l'impact de la modification d'une variable, référez-vous au guide située en haut de l'onglet. 
 Pour modifier une variable, changer la valeur située à droite du nom de la variable. Les valeurs minimum et maximum sont indiquées dans les paragraphes intitulés "SYNTAX RULES" avant chaque bloc de variables.  
 
-Pour des questions concernant l'installation de l'IDE :  
+Si vous n'avez pas encore installé l'IDE :  
 [Arduino IDE - Download](https://www.arduino.cc/en/Main/Software)
