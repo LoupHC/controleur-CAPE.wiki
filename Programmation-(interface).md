@@ -17,7 +17,7 @@ Avec le clavier à 10 chiffres et les flèches de navigation, entrez le code cor
   
 |PARAMETRE..-R1_HYST-.|  
 |.........................................|    
-|...[MIN][VALEUR][MAX].....|  
+|...[MIN][VALEUR][MAX]....|  
 |_______________________|  
 
 Avec le clavier, entrez la nouvelle valeur du paramètre et appuyez sur "Sélection" pendant 1 seconde pour confirmer.    
