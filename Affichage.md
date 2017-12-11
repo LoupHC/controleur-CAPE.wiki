@@ -17,18 +17,18 @@ Sur la troisième ligne, on lit le pourcentage d'ouverture des rollups (est et o
 Sur la quatrième ligne, on lit l'état des fans et des fournaises :  
 **F1 :OFF........|H1:OFF**
 
-## Paramètres rollup(2)
+## Paramètres rollup (2)
 
 ## Paliers : rollup1 (3)
 
-## Paliers : rollup2(4)
+## Paliers : rollup2 (4)
 
-## Paramètres fan(5)
+## Paramètres fan (5)
 
-## Paramètres fournaise(6)
+## Paramètres fournaise (6)
 
-## Heures timepoint(7)
+## Heures timepoint (7)
 
 ## Températures timepoint (8)
 
-## Géo(9)
+## Géo (9)
