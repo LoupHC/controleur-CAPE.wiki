@@ -16,8 +16,8 @@ En appuyant sur le bouton **Programmation** pendant 1 seconde, un message simila
 Avec le clavier à 10 chiffres et les flèches de navigation, entrez le code correspondant au paramètre à modifier et appuyer sur le bouton **Sélection**. Un message similaire devrait apparaître :   
   
 |PARAMETRE..-R1_HYST-.|  
-|.........................................|    
-|...[MIN][VALEUR][MAX]....|  
+|........................................|    
+|....[MIN][VALEUR][MAX]....|  
 |_______________________|  
 
 Avec le clavier, entrez la nouvelle valeur du paramètre et appuyez sur "Sélection" pendant 1 seconde pour confirmer.    
