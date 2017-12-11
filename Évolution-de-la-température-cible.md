@@ -53,7 +53,7 @@ Voici un exemple de programme temporel (**avec la syntaxe utilisée dans le code
 #define TP5_HEAT        17  
 #define TP5_COOL        19**  
 
-(À partir du coucher du soleil, la normale de température devra se situer entre 17 et 19C.)  
+À partir du coucher du soleil, la normale de température devra se situer entre 17 et 19C.  
   
 ![Programme temporel](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/programme_temporel.png)  
 
