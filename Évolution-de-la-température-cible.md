@@ -29,6 +29,6 @@ Voici un exemple de programme temporel (**avec la syntaxe utilisée dans le code
 **timepoint5.setParameters(SS, 0, 17,  19);**   
 (À partir du coucher du soleil, la normale de température devra se situer entre 17 et 19C.)  
   
-[Programme temporel](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/programme_temporel.png)  
-[Rampe 5 minutes](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/ramping_5.png)  
-[Rampe 10 minutes](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/ramping_10.png)   
+![Programme temporel](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/programme_temporel.png)  
+![Rampe 5 minutes](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/ramping_5.png)  
+![Rampe 10 minutes](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/ramping_10.png)   
