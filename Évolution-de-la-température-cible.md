@@ -13,7 +13,7 @@ La température de refroidissement est la température de référence pour les �
 L'écart entre ces deux variables est la température "normale" dans laquelle la serre peut se situer sans penser actionner quoi que ce soit. Elle est généralement plus large le jour que la nuit. 
 
 ### Programmation
-Voici un exemple de programme temporel (avec la syntaxe utilisée dans le code) : 
+Voici un exemple de programme temporel (**avec la syntaxe utilisée dans le code**) : 
   
 **#define TP1_TYPE        SR  
 #define TP1_HOUR        0  
@@ -21,7 +21,7 @@ Voici un exemple de programme temporel (avec la syntaxe utilisée dans le code) 
 #define TP1_HEAT        18  
 #define TP1_COOL        20**    
 
-(À partir de 30 minutes avant le lever du soleil, la normale de température devra se situer entre 18 et 20C.)  
+À partir de 30 minutes avant le lever du soleil, la normale de température devra se situer entre 18 et 20C.  
 
 **#define TP2_TYPE        SR  
 #define TP2_HOUR        0  
@@ -29,7 +29,7 @@ Voici un exemple de programme temporel (avec la syntaxe utilisée dans le code) 
 #define TP2_HEAT        18  
 #define TP2_COOL        22**  
 
-(À partir du lever du soleil, la normale de température devra se situer entre 18 et 22C.)  
+À partir du lever du soleil, la normale de température devra se situer entre 18 et 22C.  
 
 **#define TP3_TYPE        CLOCK  
 #define TP3_HOUR        12  
@@ -37,7 +37,7 @@ Voici un exemple de programme temporel (avec la syntaxe utilisée dans le code) 
 #define TP3_HEAT        20  
 #define TP3_COOL        24**  
 
-(À partir de 12h30, la normale de température devra se situer entre 20 et 24C.)  
+À partir de 12h30, la normale de température devra se situer entre 20 et 24C.  
 
 #define TP4_TYPE        SS  
 #define TP4_HOUR        0  
@@ -45,7 +45,7 @@ Voici un exemple de programme temporel (avec la syntaxe utilisée dans le code) 
 #define TP4_HEAT        16  
 #define TP4_COOL        18**  
 
-(À partir d'1h avant le coucher du soleil, la normale de température devra se situer entre 16 et 18C.)   
+À partir d'1h avant le coucher du soleil, la normale de température devra se situer entre 16 et 18C.   
 
 **#define TP5_TYPE        SS  
 #define TP5_HOUR        0  
