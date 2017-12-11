@@ -15,7 +15,7 @@ Si on indique :
 #define F1_MOD          3**  
 
 Les paramètres suivants vont s'appliquer  
-Modificateur : +3C (s'applique à la température de refroidissement)  
+Modificateur : +3C (s'applique à la température de refroidissement)    
 Hysteresis : 1C
 
 ## Paramètres de fournaise
@@ -34,5 +34,5 @@ Si on indique :
 #define H1_MOD          -1**  
 
 Les paramètres suivants vont s'appliquer  :  
-Modificateur : -1C (s'applique à la température de réchauffement)
+Modificateur : -1C (s'applique à la température de réchauffement)  
 Hysteresis : 2C
