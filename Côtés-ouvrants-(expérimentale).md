@@ -24,7 +24,7 @@ Les paramètres suivants vont s'appliquer:
 - 150 secondes pour la fermeture complète  
 - 30 secondes de pause entre chaque séquence d'ouverture  
 
-## Fonctionnement en paliers (rollups)
+## Fonctionnement en paliers (stage)
 
 L'ouverture des rollups est définie en fonction de l'écart mesuré entre la température mesurée dans la serre et la température de refroidissement, et se répartit sur plusieurs paliers (1-4).  Pour chaque palier, on définit le nombre de degrés d'écart et l'incrément à atteindre.  
 
