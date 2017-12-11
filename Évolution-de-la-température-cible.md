@@ -15,11 +15,11 @@ L'écart entre ces deux variables est la température "normale" dans laquelle la
 ### Programmation
 Voici un exemple de programme temporel (avec la syntaxe utilisée dans le code) : 
   
-#define TP1_TYPE        SR  
+**#define TP1_TYPE        SR  
 #define TP1_HOUR        0  
 #define TP1_MN_MOD      -30  
 #define TP1_HEAT        18  
-#define TP1_COOL        20    
+#define TP1_COOL        20**    
 
 (À partir de 30 minutes avant le lever du soleil, la normale de température devra se situer entre 18 et 20C.)  
 
