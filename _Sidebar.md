@@ -1,4 +1,4 @@
-[[Bienvenue!]]
+[[Home]]
 
 # Fonctions
 [[Évolution de la température cible]]  
