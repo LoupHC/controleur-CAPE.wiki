@@ -1,6 +1,6 @@
 Bienvenue sur le guide de l'utilisateur du **Contrôleur-avec-pas-de-nom**, un outil développé par et pour les membres de la CAPÉ (Coopérative pour l'agriculture de proximité écologique) pour permettre aux agriculteur.trice.s de proximité d'automatiser leurs serres à une fraction du coût du marché.
 
-Le code, les schémase et les plans nécessaires à la conception de ce contrôleur sont certifiés _open-source_, donc sont du domaine public. Ils peuvent être utilisés, modifiés, hackés, par n'importe qui, pour n'importe quoi, tant que les termes de la [license GPL](https://github.com/xbmc/xbmc/blob/master/LICENSE.GPL) sont respectés.
+Le code, les schémas et les plans nécessaires à la conception de ce contrôleur sont certifiés _open-source_, donc appartiennent au public. Ils peuvent être utilisés, modifiés, hackés, par n'importe qui, pour n'importe quoi, tant que les termes de la [license GPL](https://github.com/xbmc/xbmc/blob/master/LICENSE.GPL) sont respectés.
 
 Ce wiki a pour but de détailler les différentes fonctions de contrôle développées actuellement.
 
