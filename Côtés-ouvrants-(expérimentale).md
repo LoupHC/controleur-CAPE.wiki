@@ -12,19 +12,17 @@ Les paramètres de base d'un système de côté ouvrant sont les suivants :
 - Temps de pause : temps de pause entre chaque phase d'ouverture/fermeture (0-255 secondes)  
 
 ### Programmation
-Si on indique : 
-#define R1_HYST         1
-#define R1_ROTUP        189
-#define R1_ROTDOWN      150
-#define R1_PAUSE        30
+Si on indique :  
+#define R1_HYST         1  
+#define R1_ROTUP        189  
+#define R1_ROTDOWN      150  
+#define R1_PAUSE        30  
 
 Les paramètres suivants vont s'appliquer:  
 - Hysteresis : 1C  
 - 189 secondes pour l'ouverture complète  
 - 150 secondes pour la fermeture complète  
 - 30 secondes de pause entre chaque séquence d'ouverture  
-
-Les premier et dernier paramètres sont toujours définis comme "0" et "true".  
 
 ## Fonctionnement en paliers (rollups)
 
@@ -62,5 +60,5 @@ Lorsque la température dépasse la température de refroidissement de 3C, le ro
 (Lorsque la température tombe plus bas la température de refroidissement +2C, le rollup ferme à 100%)   
 
 
-Avec une température de refroidissement de 24C :  
+En fonction de l'heure de la journée :  
 [Programme en paliers](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Paliers.png)
