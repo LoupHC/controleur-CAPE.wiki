@@ -1,6 +1,6 @@
 Bienvenue sur le guide de l'utilisateur du **Contrôleur-avec-pas-de-nom**, un outil développé par et pour les membres de la CAPÉ (Coopérative pour l'agriculture de proximité écologique) pour permettre aux agriculteur.trice.s de proximité d'automatiser leurs serres à une fraction du coût du marché.
 
-Le code, les schémas et les plans nécessaires à la conception de ce contrôleur sont certifiés _open-source_, donc appartiennent au domaine public. Ils peuvent être utilisés, modifiés, hackés, par n'importe qui, pour n'importe quoi, tant que les termes de la [license GPL](https://www.gnu.org/licenses/quick-guide-gplv3.fr.html) sont respectés. Aucune garantie n'est offerte quant à l'utilisation du présent code.
+Le code, les schémas et les plans nécessaires à la conception de ce contrôleur sont certifiés _open-source_, donc appartiennent au domaine public. Ils peuvent être utilisés, modifiés, hackés, par n'importe qui, pour n'importe quoi, tant que les termes de la [license GPL](https://www.gnu.org/licenses/quick-guide-gplv3.fr.html) sont respectés.
 
 Ce wiki a pour but de détailler les différentes fonctions de contrôle développées actuellement.
 
