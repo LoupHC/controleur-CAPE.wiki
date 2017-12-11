@@ -36,14 +36,14 @@ La fermeture s'effectue lorsque la temp√©rature redescend en dessous de la temp√
 
 ### Programmation
 Si on indique :  
-#define R1_S1_MOD       0 
-#define R1_S1_TARGET    25
-#define R1_S2_MOD       1
-#define R1_S2_TARGET    50
-#define R1_S3_MOD       2
-#define R1_S3_TARGET    75
-#define R1_S4_MOD       3
-#define R1_S4_TARGET    100
+#define R1_S1_MOD       0  
+#define R1_S1_TARGET    25  
+#define R1_S2_MOD       1  
+#define R1_S2_TARGET    50  
+#define R1_S3_MOD       2  
+#define R1_S3_TARGET    75  
+#define R1_S4_MOD       3  
+#define R1_S4_TARGET    100  
 
 Avec un hysteresis de 1C :
 
