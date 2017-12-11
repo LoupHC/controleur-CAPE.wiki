@@ -39,7 +39,7 @@ Voici un exemple de programme temporel (**avec la syntaxe utilisée dans le code
 
 À partir de 12h30, la normale de température devra se situer entre 20 et 24C.  
 
-#define TP4_TYPE        SS  
+**#define TP4_TYPE        SS  
 #define TP4_HOUR        0  
 #define TP4_MN_MOD      -60  
 #define TP4_HEAT        16  
