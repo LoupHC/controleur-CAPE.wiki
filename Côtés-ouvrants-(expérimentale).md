@@ -61,4 +61,4 @@ Lorsque la température dépasse la température de refroidissement de 3C, le ro
 
 
 En fonction de l'heure de la journée :  
-[Programme en paliers](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Paliers.png)
+![Programme en paliers](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Paliers.png)
