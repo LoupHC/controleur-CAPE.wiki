@@ -19,9 +19,9 @@ Sur la quatrième ligne, on lit l'état des fans et des fournaises :
 
 ## Paramètres rollup(2)
 
-## Paliers:rollup1 (3)
+## Paliers : rollup1 (3)
 
-## Paliers:rollup2(4)
+## Paliers : rollup2(4)
 
 ## Paramètres fan(5)
 
