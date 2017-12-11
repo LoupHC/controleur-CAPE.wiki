@@ -7,17 +7,19 @@ L'interface du contrôleur se divise en deux parties :
 Le clavier comporte un clavier 10 chiffres, 2 flèches de navigation, un bouton **Sélection**, un bouton **Affichage**, un bouton **Programmation** et un bouton **Action**.  
 
 En appuyant sur le bouton **Programmation** pendant 1 seconde, un message similaire devrait apparaître :   
- ____________________  
+
+|____________________|  
 |Inserer Code :...............|  
 |...................................|   
 |............._  _  _  _............|  
 |____________________|  
 
 Avec le clavier à 10 chiffres et les flèches de navigation, entrez le code correspondant au paramètre à modifier et appuyer sur le bouton **Sélection**. Un message similaire devrait apparaître :   
- ____________________  
+
+|____________________|   
 |PARAMETRE.-R1_HYST-.|  
-|....................|   
-|[MIN][VALEUR][MAX]..|  
+|...................................|    
+|..[MIN][VALEUR][MAX]..|  
 |____________________|  
 
 Avec le clavier, entrez la nouvelle valeur du paramètre et appuyez sur "Sélection" pendant 1 seconde pour confirmer.    
