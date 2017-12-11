@@ -11,8 +11,8 @@ Pour l'arrêt de l'unité de ventilation, le même calcul d'hysteresis s'appliqu
 
 ### Programmation
 Si on indique :  
-#define F1_HYST         1  
-#define F1_MOD          3  
+**#define F1_HYST         1  
+#define F1_MOD          3**  
 
 Les paramètres suivants vont s'appliquer  
 Modificateur : +3C (s'applique à la température de refroidissement)  
@@ -30,8 +30,8 @@ Pour l'arrêt des unités de chauffage, vient s'ajouter, plutôt que se soustrai
 
 ### Programmation
 Si on indique :  
-#define H1_HYST         2  
-#define H1_MOD          -1  
+**#define H1_HYST         2  
+#define H1_MOD          -1**  
 
 Les paramètres suivants vont s'appliquer  :  
 Modificateur : -1C (s'applique à la température de réchauffement)
