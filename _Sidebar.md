@@ -1,10 +1,10 @@
 [[Bienvenue!]]
 
 # Fonctions
-[[Évolution de la température cible]]
-[[Côtés ouvrants (testée)]]
+[[Évolution de la température cible]]  
+[[Côtés ouvrants (testée)]]  
 [[Côtés ouvrants (expérimentale)]]
-[[Ventilation/fournaise]]
+[[Ventilation/fournaise]]  
 
 # Programmation
 [[Programmation (ordinateur)]]
