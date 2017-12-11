@@ -25,12 +25,12 @@ Lors d'un cycle d'ouverture ou de fermeture, un signal est envoyé le temps que 
 ### Programmation
 Si on indique :  
 
-#define R1_MOD          0  
+**#define R1_MOD          0  
 #define R1_HYST         1  
 #define R1_ROTUP        189  
 #define R1_ROTDOWN      150  
 #define R1_INC          5  
-#define R1_PAUSE        30  
+#define R1_PAUSE        30**  
 
 
 Les paramètres suivants vont s'appliquer :  
