@@ -27,7 +27,7 @@ Sur la quatrième ligne, on lit l'état des fans et des fournaises :
 
 ## Paramètres fournaise(6)
 
-## Heure timepoint(7)
+## Heures timepoint(7)
 
 ## Températures timepoint (8)
 
