@@ -8,9 +8,9 @@ Le clavier comporte un clavier 10 chiffres, 2 flèches de navigation, un bouton 
 
 En appuyant sur le bouton **Programmation** pendant 1 seconde, un message similaire devrait apparaître :   
 
-|Inserer Code :..................|  
-|......................................|   
-|............._  _  _  _...............|  
+|Inserer Code :.....................|  
+|.........................................|   
+|............._  _  _  _..................|  
 |_______________________|  
 
 Avec le clavier à 10 chiffres et les flèches de navigation, entrez le code correspondant au paramètre à modifier et appuyer sur le bouton **Sélection**. Un message similaire devrait apparaître :   
