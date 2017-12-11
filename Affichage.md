@@ -14,3 +14,17 @@ Sur la troisième ligne, on lit le pourcentage d'ouverture des rollups (est et o
 
 Sur la quatrième ligne, on lit l'état des fans et des fournaises :  
 **F1 :OFF........|H1:OFF**
+
+##(2)
+
+##(2)
+
+##(2)
+
+##(2)
+
+##(2)
+
+##(2)
+
+##(2)
