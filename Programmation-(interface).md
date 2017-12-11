@@ -6,7 +6,7 @@ L'interface du contrôleur se divise en deux parties :
 
 Le clavier comporte un clavier 10 chiffres, 2 flèches de navigation, un bouton **Sélection**, un bouton **Affichage**, un bouton **Programmation** et un bouton **Action**.  
 
-En appuyant sur le bouton **Programmation** pendant 1 seconde, un message similaire devrait apparaître :   
+En appuyant sur le bouton **Programmation** pendant 1 seconde, un message similaire devrait apparaître sur l'écran :   
 
 |Inserer Code :....................|  
 |........................................|   
