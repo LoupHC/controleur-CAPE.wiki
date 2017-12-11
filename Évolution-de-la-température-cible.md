@@ -23,19 +23,19 @@ Voici un exemple de programme temporel (avec la syntaxe utilisée dans le code) 
 
 (À partir de 30 minutes avant le lever du soleil, la normale de température devra se situer entre 18 et 20C.)  
 
-#define TP2_TYPE        SR  
+**#define TP2_TYPE        SR  
 #define TP2_HOUR        0  
 #define TP2_MN_MOD      0  
 #define TP2_HEAT        18  
-#define TP2_COOL        22  
+#define TP2_COOL        22**  
 
 (À partir du lever du soleil, la normale de température devra se situer entre 18 et 22C.)  
 
-#define TP3_TYPE        CLOCK  
+**#define TP3_TYPE        CLOCK  
 #define TP3_HOUR        12  
 #define TP3_MN_MOD      30  
 #define TP3_HEAT        20  
-#define TP3_COOL        24  
+#define TP3_COOL        24**  
 
 (À partir de 12h30, la normale de température devra se situer entre 20 et 24C.)  
 
@@ -43,15 +43,15 @@ Voici un exemple de programme temporel (avec la syntaxe utilisée dans le code) 
 #define TP4_HOUR        0  
 #define TP4_MN_MOD      -60  
 #define TP4_HEAT        16  
-#define TP4_COOL        18  
+#define TP4_COOL        18**  
 
 (À partir d'1h avant le coucher du soleil, la normale de température devra se situer entre 16 et 18C.)   
 
-#define TP5_TYPE        SS  
+**#define TP5_TYPE        SS  
 #define TP5_HOUR        0  
 #define TP5_MN_MOD      0  
 #define TP5_HEAT        17  
-#define TP5_COOL        19  
+#define TP5_COOL        19**  
 
 (À partir du coucher du soleil, la normale de température devra se situer entre 17 et 19C.)  
   
