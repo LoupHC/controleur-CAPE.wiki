@@ -12,4 +12,4 @@ Le **Contrôleur-avec-pas-de-nom** dispose de fonctionalités permettant :
 - d'actionner un ou deux systèmes de ventilation
 - d'actionner une ou deux fournaises
 
-Le programme supporte une seule sonde de température (DS18B20) et un seul module d'horloge (DS3231) pour le moment.
+Le programme supporte la sonde de température DS18B20 et le module d'horloge DS3231 pour le moment.
