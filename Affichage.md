@@ -20,17 +20,14 @@ Sur la quatrième ligne, on lit l'état des fans et des fournaises :
 **F1 :OFF........|H1:ON**
 
 ## Paramètres rollup (2)
-
+![rollupp](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/rollupp.png)
 ## Paliers : rollup1 (3)
-
-## Paliers : rollup2 (4)
-
+![stages](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/stages.png)
 ## Paramètres fan (5)
-
+![fanp](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/fanp.png)
 ## Paramètres fournaise (6)
-
+![heaterp](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/heaterp.png)
 ## Heures timepoint (7)
-
+![timpoints1](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/timepoints2.png)
 ## Températures timepoint (8)
-
-## Géo (9)
+![timepoints2](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/timepoints1.png)
