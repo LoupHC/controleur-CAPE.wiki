@@ -8,16 +8,16 @@ L'écran d'accueil indique l'état des sorties, la température, l'heure et le t
 
 
 Sur la première ligne, on lit la température, ainsi que l'interval de températures normales :  
-**21.05...........|TT: 20-24**
+**13.25...........|TT: 17-19**
 
 Sur la deuxième ligne, on lit l'heure, ainsi que le timepoint en cours :  
-**16:20...........|TP: 3**
+**16:36...........|TP: 5**
 
 Sur la troisième ligne, on lit le pourcentage d'ouverture des rollups (est et ouest):  
-**E: 20%.........|W: 10%**
+**E: 0%.........|W: 0%**
 
 Sur la quatrième ligne, on lit l'état des fans et des fournaises :  
-**F1 :OFF........|H1:OFF**
+**F1 :OFF........|H1:ON**
 
 ## Paramètres rollup (2)
 
