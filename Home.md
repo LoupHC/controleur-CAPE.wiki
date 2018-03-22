@@ -8,14 +8,13 @@ Ce wiki a pour but de détailler les différentes fonctions de contrôle dévelo
 
 Le **Contrôleur-avec-pas-de-nom** dispose de fonctionalités permettant : 
 - de définir jusqu'à 5 périodes horaires permettant de faire évoluer la température normale au courant de la journée
-- de contrôler l'ouverture et la fermeture de moteurs de côtés ouvrants, avec possibilité d'utiliser un programme distinct pour chaque côté de la serre (deux modes de contrôle sont disponibles, un présentement à l'essai, l'autre disponible de manière expérimentale)  
+- de contrôler l'ouverture et la fermeture de deux moteurs de côtés ouvrants  
 - d'actionner un ou deux systèmes de ventilation  
 - d'actionner une ou deux fournaises
 
 Détails des fonctionalités  
 [- Évolution de la température](https://github.com/LoupHC/controleur-CAPE/wiki/%C3%89volution-de-la-temp%C3%A9rature-cible-%28test%C3%A9e%29)  
-[- Ouverture des rollup (version 1)](https://github.com/LoupHC/controleur-CAPE/wiki/C%C3%B4t%C3%A9s-ouvrants-%28test%C3%A9e%29)  
-[- Ouverture des rollup (version 2)](https://github.com/LoupHC/controleur-CAPE/wiki/C%C3%B4t%C3%A9s-ouvrants-%28exp%C3%A9rimentale%29)  
+[- Ouverture des rollup](https://github.com/LoupHC/controleur-CAPE/wiki/C%C3%B4t%C3%A9s-ouvrants-%28exp%C3%A9rimentale%29)  
 [- Contrôle de ventilation et fournaises](https://github.com/LoupHC/controleur-CAPE/wiki/Ventilation-fournaise-%28exp%C3%A9rimentale%29)  
 [- Affichage](https://github.com/LoupHC/controleur-CAPE/wiki/Affichage)  
 [- Programmation via l'ordinateur](https://github.com/LoupHC/controleur-CAPE/wiki/Programmation-%28ordinateur%29)  
