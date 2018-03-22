@@ -1,5 +1,5 @@
 
-## Marqueur de temps (timepoint)
+## Marqueurs de temps (timepoints)
 Les marqueurs de temps permettent de définir l'évolution souhaitée de la température à l'intérieur de la serre, à travers la journée. Ce sont des moments dans la journée où la température de référence des fournaises et des équipements de refroidissement changent, à une vitesse plus ou moins rapide.
 Dans le programme de contrôle, pour chaque marqueur de temps, on doit définir l'heure où débute le marqueur de temps, la nouvelle température de référence des équipements de chauffage et de refroidissement, et la vitesse à laquelle s'effectuera la transition.
 
