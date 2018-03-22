@@ -1,10 +1,9 @@
 [[Home]]
 
 # Fonctions
-[[Évolution de la température cible (testée)]]  
-[[Côtés ouvrants (testée)]]  
-[[Côtés ouvrants (expérimentale)]]
-[[Ventilation/fournaise (expérimentale)]]  
+[[Évolution de la température cible]]  
+[[Côtés ouvrants]]
+[[Ventilation/fournaise]]  
 # Affichage
 [[Affichage]]
 # Programmation
