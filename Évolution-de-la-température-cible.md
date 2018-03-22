@@ -3,7 +3,7 @@
 Les marqueurs de temps permettent de définir l'évolution souhaitée de la température à l'intérieur de la serre, à travers la journée. Ce sont des moments dans la journée où la température de référence des fournaises et des équipements de refroidissement changent, à une vitesse plus ou moins rapide.
 Dans le programme de contrôle, pour chaque marqueur de temps, on doit définir l'heure où débute le marqueur de temps, la nouvelle température de référence des équipements de chauffage et de refroidissement, et la vitesse à laquelle s'effectuera la transition.
 
-###Début de la transition
+### Début de la transition
 L'heure où débute le marqueur de temps est définit par 3 paramètres: 
 - le paramètre "type"  
 - le paramètre "heure"  
@@ -15,7 +15,7 @@ La manière de calculer l'heure de début du marqueur de temps définit le "type
 - relativement au coucher du soleil (Type : SS) 
 
 Si le marqueur de temps est de type SR(sunrise) ou SS(sunset), les paramètres heure et minute s'additionneront à l'heure du lever ou du coucher du soleil pour définir l'heure où débute le marqueur de temps.
-Par exemple, si on veut qu'il commence 1h30 avant le lever du soleil, le paramètre heure sera de -1 et le paramètre minute sera de -30. 
+Par exemple, si on veut qu'il commence 1h30 avant le lever du soleil, le paramètre heure sera de -1 et le paramètre minute sera de -30.  
 À l'inverse, si on veut qu'il débute 1h15 après, le paramètre heure sera 1 et le paramètre minute, 15.
 
 ### Température de réchauffement/refroidissement (heatingTemperature, coolingTemperature)
