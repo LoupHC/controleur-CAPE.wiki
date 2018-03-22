@@ -1,28 +1,14 @@
 
 ## Paramètres de côtés ouvrants
-Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui intéragissent en parallèle avec leur propre système d'ouverture. 
-La pertinence de contrôler ses deux côtés indépendamment peut survenir lorsqu'un des deux côtés est exposé aux vents dominants, pour avoir une ouverture toujours plus grande du côté non-directement exposé. Un système d'ouverture peut actionner autant de moteurs que nécessaire (avec le boitier relais approprié évidemment). 
+Le programme peut compter un ou deux systèmes d'ouverture de côtés ouvrants. Cela permet d'avoir une ouverture des deux côtés simultanés, ou d'avoir les deux côtés qui intéragissent en parallèle avec leur propre système d'ouverture. Un système d'ouverture peut actionner autant de moteurs que nécessaire (avec le boitier relais approprié). 
 
 Les paramètres de base d'un système de côté ouvrant sont les suivants : 
 
 - Hysteresis : (voir fonctionnement en paliers)  
-- Temps d'ouverture : temps d'ouverture total en secondes (0-255 secondes)  
-- Temps de fermeture : temps de fermeture total en secondes (0-255 secondes)  
-- Incréments : unité de mesure de l'ouverture (100 recommandé pour ouverture en pourcentage) 
+- Temps d'ouverture : temps d'ouverture total en secondes (0-500 secondes)  
+- Temps de fermeture : temps de fermeture total en secondes (0-500 secondes)  
 - Temps de pause : temps de pause entre chaque phase d'ouverture/fermeture (0-255 secondes)  
 
-### Programmation
-Si on indique :  
-**#define R1_HYST         1  
-#define R1_ROTUP        189  
-#define R1_ROTDOWN      150  
-#define R1_PAUSE        30**  
-
-Les paramètres suivants vont s'appliquer:  
-- Hysteresis : 1C  
-- 189 secondes pour l'ouverture complète  
-- 150 secondes pour la fermeture complète  
-- 30 secondes de pause entre chaque séquence d'ouverture  
 
 ## Fonctionnement en paliers (stage)
 
