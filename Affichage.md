@@ -5,19 +5,17 @@ Certains écrans sont déroulants, pour naviguer de haut en bas utilisez les tou
 L'écran d'accueil indique la température, l'heure, le timepoint en cours ainsi que l'état des sorties (rollups, fournaise(s) et ventilation).  
 ![home](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Home.png)
 
-## Paramètres du premier rollup (2)
+## Paramètres des rollups (2-3)
 ![rollup1](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Rollup_1.png)
-## Paramètres du deuxième rollup (2)
-![rollup2](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Rollup_2.png)
-## Paramètres F1 ou H1 (4)
+## Paramètres de fan ou fournaise (4-7)
 ![fanp](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Fan.png)
-## Paliers : rollup1 (5)
-![stages](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Stages_1.png)
-## Paliers : rollup2 (6)
-![stages](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Stages_2.png)
-## Paramètres H1, H2 ou F2 (7)
 ![heaterp](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Heater.png)
-## Heures timepoint (7)
+## Paliers : rollup (5-6)
+Cet écran indique la température d'ouverture de chaque palier ainsi que le pourcentage d'ouverture à atteindre.
+![stages](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Stages_1.png)
+## Heures marqueur de temps (7)
+Cet écran indique l'heure de début du marqueur de de temps, l'heure de début du prochain marqueur, ainsi que le type de marqueur de temps (lever du soleil(SR), manuel (CL) ou coucher du soleil (SS)).
 ![timpoints1](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Timepoints_time.png)
 ## Températures timepoint (8)
+Cet écran indique l'écart entre la température de réchauffement et de refroidissement, ainsi que le temps de rampe au début du timepoint.
 ![timepoints2](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Tiempoints_temp.png)
