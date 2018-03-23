@@ -4,8 +4,10 @@
 [[Évolution de la température cible]]  
 [[Côtés ouvrants]]  
 [[Ventilation/fournaise]]    
-# Affichage  
-[[Affichage]]
+
 # Programmation
+[[Pour commencer...]]
 [[Programmation (ordinateur)]]
 [[Programmation (interface)]]
+# Affichage  
+[[Affichage]]
