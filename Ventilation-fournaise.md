@@ -26,4 +26,5 @@ Pour l'arrêt des unités de chauffage, vient s'ajouter, plutôt que se soustrai
 * Le modificateur de la fournaise 1 est de -1 
 
 1. Si la température baisse en bas de 15C, la fournaise a dépassé sa température d'activation (16-1), elle s'allume 
-2. Si la température remonte en haut de 16C, elle s'éteint (16(température de réchauffement)-1(modificateur) + 1(hysteresis))
+2. Si la température remonte en haut de 16C, elle s'éteint  
+(16 (température de réchauffement)-1 (modificateur) + 1 (hysteresis))
