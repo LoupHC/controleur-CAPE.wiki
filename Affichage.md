@@ -1,9 +1,8 @@
-[CONCEPTUEL - SUJET À CHANGEMENTS]
-
-Le contrôleur compte 9 écrans d'affichage différents. Pour naviguer à travers les écrans, on appuie sur le bouton "A" et on appuie sur la touche du clavier numérique correspondant aux paramètres à afficher. Certains écrans sont déroulants, pour naviguer de haut en bas utilisez les touches "*" et "#"
+Le contrôleur compte 9 écrans d'affichage différents. Pour naviguer à travers les écrans, on appuie sur le bouton "A" et on appuie sur la touche du clavier numérique correspondant aux paramètres à afficher.  
+Certains écrans sont déroulants, pour naviguer de haut en bas utilisez les touches "*" et "#"
 
 ## Accueil (1)  
-L'écran d'accueil indique la température, l'heure, le timepoint en cours ainsi que l'état des sorties.  
+L'écran d'accueil indique la température, l'heure, le timepoint en cours ainsi que l'état des sorties (rollups, fournaise(s) et ventilation).  
 ![home](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Home.png)
 
 ## Paramètres du premier rollup (2)
