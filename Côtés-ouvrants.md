@@ -20,12 +20,12 @@ La fermeture s'effectue lorsque la température redescend en dessous de la temp�
 
 **température de fermeture = température d'activation - hysteresis**
 
-Exemple: 
-La température dans la serre est de 23C et le rollup est complètement fermé.
-La température de refroidissement est de 24C.
-L'hysteresis du rollup est de 1C.
-Le modificateur du palier 1 est de +0C et sa cible est de 25%
-Le modificateur du pallier 2 et de +1C et sa cible est de 50%.
+**Exemple:  **
+- La température dans la serre est de 23C et le rollup est complètement fermé.  
+- La température de refroidissement est de 24C.  
+- L'hysteresis du rollup est de 1C.  
+- Le modificateur du palier 1 est de +0C et sa cible est de 25%  
+- Le modificateur du pallier 2 et de +1C et sa cible est de 50%.  
 
 1. Si la température monte à 24.10C, le rollup a dépassé la température d'activation du premier palier (24+0), il ouvre donc à 25%.  
 2. Si la température redescend en bas de 24C, le rollup reste ouvert sauf si la température tombe en bas de 23C (24(température de refroidissement)+0(modificateur)-1(hysteresis))  
