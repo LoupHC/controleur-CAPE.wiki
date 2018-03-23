@@ -20,12 +20,12 @@ Ces écrans indique la température d'ouverture de chaque palier ainsi que le po
 (menu déroulant)  
 
 ![stages](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Stages_1.png)
-## Heures marqueur de temps (7)
+## Heures : marqueurs de temps (7)
 Cet écran indique l'heure de début du marqueur de de temps, l'heure de début du prochain marqueur, ainsi que le type de marqueur de temps (lever du soleil(SR), manuel (CL) ou coucher du soleil (SS)).  
 (menu déroulant)  
 
 ![timpoints1](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Timepoints_time.png)
-## Températures timepoint (8)
+## Températures : marqueurs de temps (8)
 Cet écran indique l'écart entre la température de réchauffement et de refroidissement, ainsi que le temps de rampe au début du timepoint.  
 (menu déroulant)  
 
