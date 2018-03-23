@@ -20,7 +20,7 @@ La fermeture s'effectue lorsque la température redescend en dessous de la temp�
 
 **température de fermeture = température d'activation - hysteresis**
 
-###Exemple:###
+### Exemple:
 - La température dans la serre est de 23C et le rollup est complètement fermé.  
 - La température de refroidissement est de 24C.  
 - L'hysteresis du rollup est de 1C.  
