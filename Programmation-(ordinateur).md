@@ -18,15 +18,18 @@ Ces paramètres ne sont définis qu'une seule fois. Ils comprennent :
 * le relais associé à chaque sortie (0 à 7)
 * les coordonnées géographiques
 * l'heure et la date d'initalisation (À L'HEURE D'HIVER)
+
 ![globals](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Global_parameters.png)
 
 ## Variables de contrôle
 
-Ces variables sont prises en compte seulement lors du premier téléchargement. Elles peuvent être modifiées par la suite avec l'interface de programmation.
+Ces variables sont prises en compte seulement lors du premier téléchargement. Elles peuvent être modifiées par la suite avec l'interface de programmation.  
+
 ![Interface de programmation](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Programmation.png)
 
 Si vous souhaitez utiliser exclusivement le code pour programmer les paramètres, vous pouvez enlever les marqueurs de commentaire (//) situés avant #define COMPUTER_INTERFACE. 
-L'interface de programmation pourra encore être utilisée, mais les paramètres reviendront à ceux définis à chaque reset du contrôleur.
+L'interface de programmation pourra encore être utilisée, mais les paramètres reviendront à ceux définis à chaque reset du contrôleur.  
+
 ![Prog_ordi](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/computer_programming.png)
 
 ## Index des variables
