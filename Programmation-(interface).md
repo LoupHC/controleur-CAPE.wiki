@@ -13,7 +13,7 @@ Avec le clavier à 10 chiffres, entrez le code correspondant au paramètre à mo
 
 Avec les flèches, définissez la nouvelle valeur du paramètre et appuyez sur "Sélection" pour confirmer.
 
-À tout moment, appuyez sur le bouton "Affichage" pour quitter l'interface de programmation ou "Programmation pour recommencer.
+À tout moment, appuyez sur le bouton "Affichage" pour quitter l'interface de programmation ou "Programmation" pour recommencer.
 
 ## Index des paramètres 
 0001 :	SET_DAY  
