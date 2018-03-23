@@ -1,11 +1,7 @@
-Lors du premier téléchargement du code dans le arduino, la programmation du contrôleur s'effectue via l'IDE de programmation.  
-Si vous n'avez pas encore installé l'IDE :  
-[Arduino IDE - Download](https://www.arduino.cc/en/Main/Software)
-
 Pour modifier les paramètres, ouvrez le fichier _Greenhouse_prototype_CAPE_v.1.1.ino_ contenant le programme du contrôleur.
 Ensuite, cliquez sur l'onglet Greenhouse_parameter.h
 
-La liste de toutes les variables de contrôle se trouvent ici, regroupées par catégorie.  
+La liste de toutes les variables de contrôle se trouvent dans cet onglet, regroupées par catégorie.  
 
 Pour modifier une variable, changez la valeur située à droite du nom de la variable. Seules les valeurs entières sont acceptées. Les valeurs minimum et maximum sont indiquées dans les paragraphes intitulés "SYNTAX RULES" avant chaque bloc de variables.
 
