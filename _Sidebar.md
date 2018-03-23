@@ -6,8 +6,8 @@
 [[Ventilation/fournaise]]    
 
 # Programmation
-[[Pour commencer...]]
+[[Pour commencer...]]  
 [[Programmation (ordinateur)]]
-[[Programmation (interface)]]
+[[Programmation (interface)]]  
 # Affichage  
 [[Affichage]]
