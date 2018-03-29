@@ -116,10 +116,10 @@ Par exemple, un override de déshumidification consistant à partir la fournaise
 `#define HEATER1_DESHUM_STOP_MIN        15`  
 
 `//#define FAN1_DESHUM`(Les marqueurs de commentaires (//) sont mis car la ventilation n'est pas incluse dans le cycle)  
-`#define FAN1_DESHUM_START_HOUR         6`  
-`#define FAN1_DESHUM_START_MIN          0`  
-`#define FAN1_DESHUM_STOP_HOUR          6`  
-`#define FAN1_DESHUM_STOP_MIN           30`  
+`//#define FAN1_DESHUM_START_HOUR         6`  
+`//#define FAN1_DESHUM_START_MIN          0`  
+`//#define FAN1_DESHUM_STOP_HOUR          6`  
+`//#define FAN1_DESHUM_STOP_MIN           30`  
 
 `#define ROLLUP1_DESHUM`  
 `#define ROLLUP1_DESHUM_INCREMENT       50`  
