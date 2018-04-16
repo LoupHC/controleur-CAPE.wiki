@@ -6,7 +6,7 @@ Ce wiki a pour but de détailler les différentes fonctions de contrôle dévelo
 
 ## Aperçu des fonctionnalités
 
-Le **Contrôleur-avec-pas-de-nom** dispose de fonctionalités permettant : 
+L'**Otomate** dispose de fonctionalités permettant : 
 - de définir jusqu'à 4 périodes horaires permettant de faire évoluer la température normale au courant de la journée
 - de contrôler l'ouverture et la fermeture de deux moteurs de côtés ouvrants  
 - d'actionner un ou deux systèmes de ventilation  
