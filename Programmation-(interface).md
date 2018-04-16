@@ -2,24 +2,24 @@ L'interface du contrôleur se divise en deux parties :
 - un clavier matriciel 4x4  
 - un écran LCD 20x4  
 
-Le clavier comporte un clavier 10 chiffres, 2 flèches de navigation, un bouton **Sélection**, un bouton **Affichage**, un bouton **Programmation** et un bouton **Action**.  
-Si vous utilisez un clavier standard, **#** correspond à la flèche par en haut, * à la flèche par en bas, **A** au bouton Affichage, **B** au bouton Programmation, **C** au bouton Action et **D** au bouton Sélection.
+Le clavier comporte un clavier 10 chiffres, 2 flèches de navigation, un bouton**A(affichage)**, un bouton **B(bidouiller les paramètre)**, un bouton **C(Commettre une action)** et un bouton **D(D'accord!)**.
 
-En appuyant sur le bouton **Programmation**, un écran similaire devrait apparaître sur l'écran :   
+En appuyant sur le bouton **Bidouiller**, un écran similaire devrait apparaître sur l'écran :   
 ![program](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Enter_parameter1.png)
 
-Avec le clavier à 10 chiffres, entrez le code correspondant au paramètre à modifier et appuyer sur le bouton **Sélection**. Un message similaire devrait apparaître :   
+Avec le clavier à 10 chiffres, entrez le code correspondant au paramètre à modifier et appuyer sur le bouton **D'accord!**. Un message similaire devrait apparaître :   
 ![set](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Parameter_selected.png)
 
-Avec les flèches, définissez la nouvelle valeur du paramètre et appuyez sur "Sélection" pour confirmer.
+Avec les flèches, définissez la nouvelle valeur du paramètre et appuyez sur "D'accord" pour confirmer.
 
-À tout moment, appuyez sur le bouton "Affichage" pour quitter l'interface de programmation ou "Programmation" pour recommencer.
+À tout moment, appuyez sur le bouton "Affichage" pour quitter l'interface de programmation ou "Bidouiller" pour recommencer.
 
 ## Index des paramètres 
 0001 :	SET_DAY  
 0002 :	SET_MONTH  
 0003 :	SET_YEAR  
-0004 :	SET_TIME  
+0004 :	SET_TIME 
+5555 :  TEST_ROLLUPS
 1100 :	R1-HYST  
 1101 :	R1-ROT_UP  
 1102 :	R1-ROT_DOWN  
