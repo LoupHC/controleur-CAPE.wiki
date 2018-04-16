@@ -2,7 +2,7 @@ L'interface du contrôleur se divise en deux parties :
 - un clavier matriciel 4x4  
 - un écran LCD 20x4  
 
-Le clavier comporte un clavier 10 chiffres, 2 flèches de navigation, un bouton**A(affichage)**, un bouton **B(bidouiller les paramètre)**, un bouton **C(Commettre une action)** et un bouton **D(D'accord!)**.
+Le clavier comporte un clavier 10 chiffres, 2 flèches de navigation(* et #), un bouton**A(affichage)**, un bouton **B(bidouiller les paramètre)**, un bouton **C(Commettre une action)** et un bouton **D(D'accord!)**.
 
 En appuyant sur le bouton **Bidouiller**, un écran similaire devrait apparaître sur l'écran :   
 ![program](https://github.com/LoupHC/controleur-CAPE/blob/master/Images/Enter_parameter1.png)
