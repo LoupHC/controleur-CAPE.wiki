@@ -18,7 +18,7 @@ Avec les flèches, définissez la nouvelle valeur du paramètre et appuyez sur "
 0001 :	SET_DAY  
 0002 :	SET_MONTH  
 0003 :	SET_YEAR  
-0004 :	SET_TIME 
+0004 :	SET_TIME  
 5555 :  TEST_ROLLUPS
 1100 :	R1-HYST  
 1101 :	R1-ROT_UP  
