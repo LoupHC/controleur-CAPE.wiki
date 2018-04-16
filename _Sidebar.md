@@ -11,3 +11,5 @@
 [[Programmation (interface)]]  
 # Affichage  
 [[Affichage]]
+# Troubleshooting
+[[Troubleshooting]]
